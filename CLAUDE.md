@@ -31,3 +31,8 @@ default attribution guidance.
   only with `npm test` passing, and rebuild the fixtures with `test/make_fixtures.py` when the
   Python engine changes.
 - No build step and no framework: the owner must be able to read and explain every file.
+
+## Before saying a step can't be done
+
+Try every tool the session has (other sessions, the owner's PC, a subagent) and quote what each one returned before
+saying a step can't be done. When the owner has handed you a task, do it; never end with "if you want" or "want me to".
